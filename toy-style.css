@@ -1,0 +1,50 @@
+body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    background-color: #e3f2ff;
+}
+
+/* Encabezado */
+header {
+    background-color: #1e90ff;
+    color: yellow;
+    text-align: center;
+    padding: 35px;
+    font-family: "Comic Sans MS", cursive;
+}
+
+/* Menú */
+nav {
+    background-color: #ffcf00;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #1e2bff;
+    margin: 0 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Contenido */
+.contenido {
+    padding: 30px;
+}
+
+h2, h3 {
+    color: #0056b8;
+}
+
+/* Pie de página */
+footer {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
